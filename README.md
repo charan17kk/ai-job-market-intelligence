@@ -5,6 +5,10 @@
 
 Turn a company's public Greenhouse job board into a clear picture of **which technical skills employers are asking for** - with optional Gemini AI analysis of individual job descriptions and automated evidence checks on the AI's output.
 
+## Try it
+
+Run it on the Apify Store: [apify.com/charan3214/ai-job-market-intelligence](https://apify.com/charan3214/ai-job-market-intelligence)
+
 ## Demo video
 
 [Watch the 60-second demo on YouTube](https://youtu.be/q0ht7NOpZH0)
