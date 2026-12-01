@@ -1,0 +1,230 @@
+{
+  "_provenance": "Saved Gemini output extracted unchanged from the Actor's dataset export (build 0.1.3, before category/coverage_review existed). Baseline for the offline coverage audit; not a quality result.",
+  "company": "gitlab",
+  "model": "gemini-3.5-flash-lite",
+  "status": "completed",
+  "jobs_analyzed": 3,
+  "analyses": [
+    {
+      "job_id": 8940982002,
+      "job_title": "Applied AI Engineer, Enterprise AI",
+      "job_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+      "analysis": {
+        "role_title": "Applied AI Engineer, Enterprise AI",
+        "mandatory_skills": [
+          {
+            "skill": "Modern scripting language (Python, JavaScript/TypeScript, or similar)",
+            "evidence": "Strong proficiency in at least one modern scripting language (Python, JavaScript/TypeScript, or similar)"
+          },
+          {
+            "skill": "REST APIs, GraphQL, and integration patterns",
+            "evidence": "solid understanding of REST APIs, GraphQL, and integration patterns"
+          },
+          {
+            "skill": "Prompt engineering",
+            "evidence": "Prompt engineering as a core discipline: designing effective system prompts, managing context windows, structuring multi-turn interactions, evaluating output quality, and iterating systematically on prompt design."
+          },
+          {
+            "skill": "Model selection and cost-performance trade-offs",
+            "evidence": "Model selection and cost-performance trade-offs: developing judgment on when a smaller fine-tuned model outperforms a general-purpose large one, when RAG is the right architecture versus expanding the context window, and how to think about capability versus cost."
+          },
+          {
+            "skill": "Agentic architecture patterns",
+            "evidence": "Agentic architecture patterns: tool use, multi-agent orchestration, human-in-the-loop designs, guardrails, evaluation frameworks, and production-grade reliability patterns."
+          },
+          {
+            "skill": "LLM ecosystem experience",
+            "evidence": "Practical fluency across the LLM ecosystem: hands-on experience with models from Anthropic, OpenAI, open-source alternatives, and growing judgment about which to reach for and when."
+          },
+          {
+            "skill": "AI Safety & Risk Awareness",
+            "evidence": "You think critically about how the solutions you build could be exploited, misused, or produce unintended consequences. You know how to design appropriate guardrails (input validation, output filtering, access controls, prompt injection defenses, and data leakage prevention)"
+          }
+        ],
+        "preferred_skills": [
+          {
+            "skill": "GitLab platform and CI/CD workflows",
+            "evidence": "Experience with GitLab platform and CI/CD workflows"
+          },
+          {
+            "skill": "Solutions engineering, solutions architecture, consulting, or stakeholder-facing technical roles",
+            "evidence": "Background in solutions engineering, solutions architecture, consulting, or other stakeholder-facing technical roles"
+          },
+          {
+            "skill": "Value stream mapping, flow metrics, or Theory of Constraints thinking",
+            "evidence": "Familiarity with value stream mapping, flow metrics, or Theory of Constraints thinking"
+          },
+          {
+            "skill": "Low-code/no-code orchestration tools",
+            "evidence": "Experience with low-code/no-code orchestration tools (n8n, Make, Workato) alongside custom development"
+          },
+          {
+            "skill": "Startup or high-growth company experience",
+            "evidence": "Previous startup or high-growth company experience"
+          }
+        ],
+        "experience_expectations": "Not specified",
+        "responsibilities": [
+          "Contribute to problem diagnosis alongside the team.",
+          "Own the build and deployment of AI solutions, from technical design through implementation, deployment, and iteration.",
+          "Design, develop, and ship AI-powered solutions quickly, delivering working prototypes in days, not months.",
+          "Build solutions that reduce bottlenecks, shorten lead times, and increase throughput.",
+          "Integrate AI capabilities into GitLab's internal business systems and workflows using APIs, orchestration tools, and modern AI platforms.",
+          "Be Customer Zero: use GitLab's AI products in our own internal workflows and share feedback with R&D.",
+          "Partner with stakeholders to translate requirements into working solutions.",
+          "Track success against defined business metrics, flow metrics, and feedback loops.",
+          "Contribute to documentation and reusable patterns."
+        ],
+        "ai_ml_focus": "Build and deploy AI-powered solutions and internal integrations for GitLab's internal operations (Sales, Marketing, and Customer Support) using LLMs, prompt engineering, RAG, agentic architectures, and guardrails.",
+        "summary": "GitLab is seeking an Applied AI Engineer for their Enterprise AI team to build and deploy AI-powered solutions for internal operations. The role involves hands-on coding, prompt engineering, agentic architecture design, API integrations, and collaborating with stakeholders in a remote environment.",
+        "unclear_requirements": []
+      }
+    },
+    {
+      "job_id": 8704363002,
+      "job_title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
+      "job_url": "https://job-boards.greenhouse.io/gitlab/jobs/8704363002",
+      "analysis": {
+        "role_title": "Backend Engineer (Python), AI Engineering: Agent Foundations",
+        "mandatory_skills": [
+          {
+            "skill": "Python backend development",
+            "evidence": "Experience building and maintaining production Python backend applications, including APIs, asynchronous or background processing, and data models."
+          },
+          {
+            "skill": "LLM application frameworks",
+            "evidence": "Experience with LLM application frameworks such as LangGraph, or designing and shipping AI-powered backend features or harnesses."
+          },
+          {
+            "skill": "API design",
+            "evidence": "Skill in designing or extending APIs (REST, GraphQL or gRPC) with attention to scalability, maintainability and backward compatibility."
+          },
+          {
+            "skill": "Performance optimization",
+            "evidence": "Experience finding and fixing performance bottlenecks in applications."
+          },
+          {
+            "skill": "Communication",
+            "evidence": "Clear written and verbal communication, including technical proposals and documentation, in a remote, async, cross-functional team."
+          }
+        ],
+        "preferred_skills": [
+          {
+            "skill": "Ruby on Rails, JavaScript, and Vue",
+            "evidence": "Familiarity with Ruby on Rails and/or JavaScript and Vue is a plus."
+          }
+        ],
+        "experience_expectations": "Intermediate level",
+        "responsibilities": [
+          "Develop, ship and maintain features for the Duo Agent Platform in the Duo Workflow Service, the AI Gateway and, where needed, the GitLab monolith.",
+          "Build and improve agentic flows and their reusable parts with LangChain and LangGraph, including the Flow Registry.",
+          "Work with Product Management, UX, frontend, backend and AI specialists to refine requirements and ship improvements in small iterations.",
+          "Design, implement and review APIs and the backend logic behind them.",
+          "Improve and extend automated testing, including evaluations of agent and flow behavior.",
+          "Share standards, patterns and learnings with other engineers.",
+          "Join Tier 2 on-call rotations to troubleshoot production issues, contribute to root cause analysis, and improve observability and resiliency.",
+          "Keep an eye on the competitive landscape to help keep GitLab's agent platform best-in-class.",
+          "Take part in on-call or operational support where your team’s ownership model requires it."
+        ],
+        "ai_ml_focus": "High focus on agentic AI experiences, building reusable building blocks for AI agents and flows, using LangChain and LangGraph, and working within the AI Gateway and Duo Agent Platform.",
+        "summary": "GitLab is seeking an Intermediate Backend Engineer (Python) for their Agent Foundations stage to build the foundations for agentic AI experiences, working with Python, LangGraph, and LLM application frameworks in a remote environment.",
+        "unclear_requirements": []
+      }
+    },
+    {
+      "job_id": 8556658002,
+      "job_title": "Senior Applied AI Engineer, Enterprise AI",
+      "job_url": "https://job-boards.greenhouse.io/gitlab/jobs/8556658002",
+      "analysis": {
+        "role_title": "Senior Applied AI Engineer, Enterprise AI",
+        "mandatory_skills": [
+          {
+            "skill": "Modern scripting language (Python, JavaScript/TypeScript, or similar)",
+            "evidence": "Strong proficiency in at least one modern scripting language (Python, JavaScript/TypeScript, or similar)"
+          },
+          {
+            "skill": "REST APIs, GraphQL, and integration patterns",
+            "evidence": "solid understanding of REST APIs, GraphQL, and integration patterns."
+          },
+          {
+            "skill": "Prompt engineering",
+            "evidence": "Prompt engineering as a core discipline: designing effective system prompts, managing context windows, structuring multi-turn interactions, evaluating output quality, and iterating systematically on prompt design."
+          },
+          {
+            "skill": "Model selection and cost-performance trade-offs",
+            "evidence": "Model selection and cost-performance trade-offs: understanding when a smaller fine-tuned model outperforms a general-purpose large one, when RAG is the right architecture versus expanding the context window, and how to make principled decisions about capability versus cost."
+          },
+          {
+            "skill": "Agentic architecture patterns",
+            "evidence": "Agentic architecture patterns: tool use, multi-agent orchestration, human-in-the-loop designs, guardrails, evaluation frameworks, and production-grade reliability patterns."
+          },
+          {
+            "skill": "LLM ecosystem familiarity",
+            "evidence": "Practical fluency across the LLM ecosystem: hands-on experience with models from Anthropic, OpenAI, open-source alternatives, and the judgment to know which to reach for and when."
+          },
+          {
+            "skill": "AI Safety & Risk Awareness",
+            "evidence": "You think critically about how the solutions you build could be exploited, misused, or produce unintended consequences. You know how to design appropriate guardrails (input validation, output filtering, access controls, prompt injection defenses, and data leakage prevention)"
+          },
+          {
+            "skill": "Systems Thinking & Diagnostic Rigor",
+            "evidence": "The ability to look at a complex process and see the constraint. Comfortable mapping how work flows end-to-end, identifying bottlenecks, and tracing problems to root causes before proposing solutions."
+          },
+          {
+            "skill": "Business System Expertise",
+            "evidence": "Familiarity with the landscape of enterprise business systems, CRM (Salesforce), marketing automation (Marketo), support platforms (Zendesk), integration and orchestration tools (Workato), AI platforms (Relevance AI), and enterprise search and knowledge tools (Glean)."
+          },
+          {
+            "skill": "End-to-End Ownership",
+            "evidence": "Track record of owning complex initiatives from discovery through delivery. Comfortable operating with ambiguity and driving to measurable outcomes independently."
+          },
+          {
+            "skill": "Product Mindset",
+            "evidence": "Ability to scope MVPs, prioritize ruthlessly, and deliver iteratively. In addition, consider adoption, user experience, and business outcomes."
+          }
+        ],
+        "preferred_skills": [
+          {
+            "skill": "GitLab platform and CI/CD workflows",
+            "evidence": "Experience with GitLab platform and CI/CD workflows"
+          },
+          {
+            "skill": "Solutions engineering, consulting, or stakeholder-facing technical roles",
+            "evidence": "Background in solutions engineering, solutions architecture, consulting, or other stakeholder-facing technical roles, combining strong engineering skills with stakeholder engagement, solution design, and root cause analysis."
+          },
+          {
+            "skill": "Value stream mapping, flow metrics, or Theory of Constraints thinking",
+            "evidence": "Familiarity with value stream mapping, flow metrics, or Theory of Constraints thinking"
+          },
+          {
+            "skill": "Low-code/no-code orchestration tools",
+            "evidence": "Experience with low-code/no-code orchestration tools (n8n, Make, Workato) alongside custom development"
+          },
+          {
+            "skill": "Startup or high-growth company experience",
+            "evidence": "Previous startup or high-growth company experience"
+          },
+          {
+            "skill": "Mentoring or leading technical projects",
+            "evidence": "Experience mentoring or leading technical projects with junior engineers"
+          }
+        ],
+        "experience_expectations": "Not specified",
+        "responsibilities": [
+          "Diagnose business problems before building solutions. Map workflows, identify constraints, and confirm whether AI is the right intervention.",
+          "Own AI initiatives end-to-end, from stakeholder discovery and technical design through implementation, deployment, and iteration.",
+          "Design, develop, and ship AI-powered solutions quickly, delivering working prototypes in days, not months, with a focus on practical outcomes and measurable business value.",
+          "Improve organizational flow by building solutions that reduce bottlenecks, shorten lead times, and increase throughput.",
+          "Integrate AI capabilities into GitLab's internal business systems and workflows using APIs, orchestration tools, and modern AI platforms.",
+          "Be Customer Zero: use GitLab's AI products in our own internal workflows, assess how they perform in practice, and share feedback with R&D.",
+          "Partner closely with stakeholders across functions to understand the real constraints and align on outcomes.",
+          "Define and track success through business metrics, flow metrics, and feedback loops.",
+          "Contribute to technical direction by evaluating tools, documenting patterns, and creating reusable foundations."
+        ],
+        "ai_ml_focus": "Enterprise internal operations, workflow automation, prompt engineering, RAG, agentic architecture patterns, and LLM integration.",
+        "summary": "GitLab is seeking a Senior Applied AI Engineer to design, build, and deploy AI-powered solutions for internal enterprise operations. The role focuses on end-to-end ownership from discovery to deployment, leveraging modern LLMs, prompt engineering, agentic patterns, and enterprise business systems to optimize internal workflows and organizational flow.",
+        "unclear_requirements": []
+      }
+    }
+  ]
+}

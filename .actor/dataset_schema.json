@@ -1,0 +1,391 @@
+{
+    "actorSpecification": 1,
+    "title": "Job listings",
+    "description": "One record per public job listing collected from the Greenhouse board.",
+    "fields": {
+        "type": "object",
+        "properties": {
+            "source": {
+                "type": "string",
+                "description": "Always 'Greenhouse'."
+            },
+            "board_token": {
+                "type": "string",
+                "description": "Greenhouse board token (company identifier) that was queried."
+            },
+            "job_id": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "description": "Greenhouse job ID."
+            },
+            "title": {
+                "type": "string",
+                "description": "Job title."
+            },
+            "location": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "description": "Location name as published."
+            },
+            "updated_at": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "description": "Last update time reported by Greenhouse."
+            },
+            "job_url": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "description": "Public URL of the job advertisement."
+            },
+            "description": {
+                "type": "string",
+                "description": "Full job description as plain text."
+            },
+            "role_description": {
+                "type": "string",
+                "description": "Description from 'An overview of this role' onward when that marker exists, otherwise the full description. Skills are detected in this text."
+            },
+            "skills": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "description": "Technical skills MENTIONED in the title or role description (keyword detection; not proof they are mandatory)."
+            },
+            "skill_count": {
+                "type": "integer",
+                "description": "Number of detected skills."
+            },
+            "departments": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "description": "Department names."
+            },
+            "offices": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "description": "Office names."
+            },
+            "gemini_analysis": {
+                "type": [
+                    "object",
+                    "null"
+                ],
+                "description": "Gemini's structured analysis. Only present for the few jobs selected for AI analysis; otherwise null.",
+                "properties": {
+                    "role_title": {
+                        "type": "string"
+                    },
+                    "mandatory_skills": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "skill": {
+                                    "type": "string"
+                                },
+                                "category": {
+                                    "type": "string",
+                                    "description": "Requirement category. Optional: absent in analyses produced before categories existed. One of: technical_skills, ai_ml, engineering_practices, platforms_infrastructure, business_domain, problem_solving, communication_collaboration, ownership_leadership, other."
+                                },
+                                "evidence": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "description": "Candidate requirements stated as required or expected. May include non-technical competencies. Field name kept for compatibility."
+                    },
+                    "preferred_skills": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "skill": {
+                                    "type": "string"
+                                },
+                                "category": {
+                                    "type": "string",
+                                    "description": "Requirement category. Optional: absent in analyses produced before categories existed. One of: technical_skills, ai_ml, engineering_practices, platforms_infrastructure, business_domain, problem_solving, communication_collaboration, ownership_leadership, other."
+                                },
+                                "evidence": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "description": "Candidate requirements stated as optional (a plus, preferred, nice to have)."
+                    },
+                    "experience_expectations": {
+                        "type": "string"
+                    },
+                    "responsibilities": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "ai_ml_focus": {
+                        "type": "string"
+                    },
+                    "summary": {
+                        "type": "string"
+                    },
+                    "unclear_requirements": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "coverage_review": {
+                        "type": "object",
+                        "description": "AI-generated self-review of the qualification sections. It helps a person find omissions; it is NOT proof that nothing was missed and never replaces human review. Optional: absent in analyses produced before it existed. Nothing in it is required, so older records remain valid.",
+                        "properties": {
+                            "review_status": {
+                                "type": "string",
+                                "description": "Always 'ai_self_review' (added by the Actor, not by Gemini)."
+                            },
+                            "human_review_required": {
+                                "type": "boolean",
+                                "description": "Always true (added by the Actor)."
+                            },
+                            "sections_reviewed": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                },
+                                "description": "Heading text of the qualification sections Gemini says it examined, or '(no heading)'."
+                            },
+                            "requirements_added_after_review": {
+                                "type": "array",
+                                "description": "Requirements Gemini says it found in its second pass and added to the main lists.",
+                                "items": {
+                                    "type": "object",
+                                    "properties": {
+                                        "requirement": {
+                                            "type": "string",
+                                            "description": "The 'skill' name of an entry in the main list."
+                                        },
+                                        "added_to": {
+                                            "type": "string",
+                                            "enum": [
+                                                "mandatory",
+                                                "preferred"
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            "unclassified_statements": {
+                                "type": "array",
+                                "description": "Candidate qualifications Gemini could not confidently classify.",
+                                "items": {
+                                    "type": "object",
+                                    "properties": {
+                                        "requirement": {
+                                            "type": "string"
+                                        },
+                                        "source_evidence": {
+                                            "type": "string",
+                                            "description": "Exact quotation from the job description."
+                                        },
+                                        "source_section": {
+                                            "type": "string"
+                                        },
+                                        "reason": {
+                                            "type": "string"
+                                        },
+                                        "suggested_classification": {
+                                            "type": "string",
+                                            "enum": [
+                                                "mandatory",
+                                                "preferred",
+                                                "ambiguous",
+                                                "undetermined"
+                                            ]
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "gemini_evaluation": {
+                "type": [
+                    "object",
+                    "null"
+                ],
+                "description": "Automated checks on gemini_analysis (structure, evidence found in the job text, duplicate classifications). Not a measure of accuracy; human_review_required is always true.",
+                "properties": {
+                    "status": {
+                        "type": "string",
+                        "enum": [
+                            "passed_automated_checks",
+                            "passed_with_warnings",
+                            "failed_automated_checks"
+                        ]
+                    },
+                    "human_review_required": {
+                        "type": "boolean"
+                    },
+                    "human_review_reason": {
+                        "type": "string"
+                    },
+                    "checks": {
+                        "type": "object",
+                        "description": "Detailed automated checks. checks.coverage_review reports the structure, evidence and consistency checks on the coverage review (status: not_provided, malformed, provided_with_issues or provided). These are checks, not a measure of accuracy."
+                    },
+                    "warnings": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "description": "Codes of automated warnings, e.g. evidence_not_found_in_source, potential_omissions_reported. Empty when none."
+                    },
+                    "evaluation_version": {
+                        "type": "integer"
+                    }
+                }
+            }
+        }
+    },
+    "views": {
+        "overview": {
+            "title": "Jobs overview",
+            "transformation": {
+                "fields": [
+                    "title",
+                    "location",
+                    "departments",
+                    "skills",
+                    "skill_count",
+                    "job_url"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "title": {
+                        "label": "Title",
+                        "format": "text"
+                    },
+                    "location": {
+                        "label": "Location",
+                        "format": "text"
+                    },
+                    "departments": {
+                        "label": "Departments",
+                        "format": "array"
+                    },
+                    "skills": {
+                        "label": "Detected skills",
+                        "format": "array"
+                    },
+                    "skill_count": {
+                        "label": "Skills",
+                        "format": "number"
+                    },
+                    "job_url": {
+                        "label": "Job URL",
+                        "format": "link"
+                    }
+                }
+            }
+        },
+        "ai_analyzed": {
+            "title": "Jobs with AI analysis",
+            "transformation": {
+                "fields": [
+                    "title",
+                    "gemini_analysis.summary",
+                    "gemini_analysis.experience_expectations",
+                    "gemini_evaluation.status",
+                    "job_url"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "title": {
+                        "label": "Title",
+                        "format": "text"
+                    },
+                    "gemini_analysis.summary": {
+                        "label": "AI summary",
+                        "format": "text"
+                    },
+                    "gemini_analysis.experience_expectations": {
+                        "label": "Experience",
+                        "format": "text"
+                    },
+                    "gemini_evaluation.status": {
+                        "label": "Automated check result",
+                        "format": "text"
+                    },
+                    "job_url": {
+                        "label": "Job URL",
+                        "format": "link"
+                    }
+                }
+            }
+        },
+        "ai_review_flags": {
+            "title": "AI review flags",
+            "transformation": {
+                "fields": [
+                    "title",
+                    "gemini_evaluation.status",
+                    "gemini_evaluation.warnings",
+                    "gemini_analysis.coverage_review.sections_reviewed",
+                    "gemini_analysis.coverage_review.requirements_added_after_review",
+                    "gemini_analysis.coverage_review.unclassified_statements",
+                    "job_url"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "title": {
+                        "label": "Title",
+                        "format": "text"
+                    },
+                    "gemini_evaluation.status": {
+                        "label": "Automated check result",
+                        "format": "text"
+                    },
+                    "gemini_evaluation.warnings": {
+                        "label": "Warnings",
+                        "format": "array"
+                    },
+                    "gemini_analysis.coverage_review.sections_reviewed": {
+                        "label": "Sections reviewed (AI)",
+                        "format": "array"
+                    },
+                    "gemini_analysis.coverage_review.requirements_added_after_review": {
+                        "label": "Added after review (AI)",
+                        "format": "array"
+                    },
+                    "gemini_analysis.coverage_review.unclassified_statements": {
+                        "label": "Unclassified (AI)",
+                        "format": "array"
+                    },
+                    "job_url": {
+                        "label": "Job URL",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}

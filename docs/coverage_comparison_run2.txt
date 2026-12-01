@@ -1,0 +1,44 @@
+COVERAGE: BEFORE VERSUS AFTER
+Descriptive before-versus-after coverage comparison. It is NOT an accuracy score: this tool computes no precision, recall, F1 or accuracy (use benchmark.benchmark for scoring). Gemini results are never modified, and Gemini's own coverage review is never accepted as correct.
+The inventory labels are human-certified (reviewer: charan). The explicit coverage mappings, the coverage judgements and all Gemini output remain AI-assisted or AI-generated and are not certified.
+
+Baseline: gemini-3.5-flash-lite jobs ['8556658002', '8704363002', '8940982002']
+New:      gemini-3.5-flash-lite jobs ['8556658002', '8704363002', '8940982002']
+Inventory: 47 requirements
+
+                    direct       partial   not_emitted     uncertain  not_analyzed
+baseline                31             6            10             0             0
+new                     40             6             1             0             0
+change                   9             0            -9             0             0
+
+  job 8556658002: direct/partial/not-emitted baseline 16/2/2 -> new 17/3/0
+  job 8704363002: direct/partial/not-emitted baseline 4/2/2 -> new 7/0/1
+  job 8940982002: direct/partial/not-emitted baseline 11/2/6 -> new 16/3/0
+
+Improved (12), regressed (0), needs review (0), job missing (0), unchanged 35
+  improved                   AAI-01  not_emitted -> partial  Technology curiosity and sound engineering fundamentals
+  improved                   AAI-10  not_emitted -> partial  Workflow mapping, constraint analysis and diagnosing flow bo
+  improved                   AAI-11  not_emitted -> direct  Familiarity with enterprise business systems and how they fi
+  improved                   AAI-12  not_emitted -> direct  Cross-functional stakeholder communication and translation b
+  improved                   AAI-13  not_emitted -> direct  Ownership of scoped initiatives from design through delivery
+  improved                   AAI-14  not_emitted -> direct  Product mindset: MVP scoping, prioritization, iteration, ado
+  improved                   AAI-16  partial -> direct  Background in solutions engineering, architecture, consultin
+  improved                   SAI-01  not_emitted -> partial  Technology curiosity and balanced engineering fundamentals
+  improved                   SAI-12  not_emitted -> direct  Broad functional understanding and ability to understand sta
+  improved                   BEP-02  partial -> direct  LLM application framework experience such as LangGraph OR sh
+  improved                   BEP-05  partial -> direct  Familiarity with Ruby on Rails and/or JavaScript and Vue
+  improved                   BEP-08  not_emitted -> direct  Openness to learning and applying skills from related techno
+
+New Gemini items: 42 | not in inventory: 0 | label differs from inventory: 0 | evidence not in source: 0
+Items in the baseline but not in the new output: 30
+
+Coverage-review warnings (new analysis):
+  job 8940982002: review present=True | added=0 | unclassified=0 | evaluation=passed_automated_checks | warnings=[]
+  job 8556658002: review present=True | added=0 | unclassified=0 | evaluation=passed_automated_checks | warnings=[]
+  job 8704363002: review present=True | added=0 | unclassified=0 | evaluation=passed_automated_checks | warnings=[]
+
+Jobs missing from baseline: none
+Jobs missing from new analysis: none
+Analysed but not in inventory: none
+
+No accuracy, precision, recall or F1 is reported.

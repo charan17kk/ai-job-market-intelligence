@@ -1,0 +1,79 @@
+{
+    "_note": "Explicit scope judgements for the 6 Partial requirements, from the workbook's AI-assisted audit (Requirement Inventory: 'Gemini Output / Mapping' and 'Audit Note'); AAI-16 was reclassified from Direct to Partial by project review. They are NOT human-certified. For BEP-02 and BEP-05 the evidence text matches exactly, but the audit judged Gemini's skill LABEL narrower or distorted, so the status is recorded explicitly here instead of being inferred. AAI-01 and SAI-01 were added later: 'Solid engineering fundamentals' captures the 'sound engineering fundamentals' half of each compound requirement (its quote is the next sentence of the same 'A Technologist at Heart' paragraph), so they are Partial rather than not emitted wherever that skill is present. These two are AI-assisted judgements too, and only_if_skill_present means the entry is simply not applied to an analysis without that skill (for example the baseline, which stays not_emitted).",
+    "mappings": [
+        {
+            "requirement_id": "AAI-02",
+            "job_id": "8940982002",
+            "gemini_skills": [
+                "Modern scripting language (Python, JavaScript/TypeScript, or similar)"
+            ],
+            "status": "partial",
+            "note": "Language proficiency overlaps, but the output does not separately capture end-to-end implementation, maintainability, debugging and independent production-quality delivery."
+        },
+        {
+            "requirement_id": "AAI-16",
+            "job_id": "8940982002",
+            "gemini_skills": [
+                "Solutions engineering, solutions architecture, consulting, or stakeholder-facing technical roles"
+            ],
+            "status": "partial",
+            "note": "Gemini captures the role-background category but does not preserve all supporting qualifications; its evidence quote is cut off after 'roles' and omits 'combining strong engineering skills with stakeholder engagement, solution design, and root cause analysis'."
+        },
+        {
+            "requirement_id": "SAI-02",
+            "job_id": "8556658002",
+            "gemini_skills": [
+                "Modern scripting language (Python, JavaScript/TypeScript, or similar)"
+            ],
+            "status": "partial",
+            "note": "Language proficiency overlaps, but Gemini does not separately capture end-to-end coding, code quality, debugging and independent delivery."
+        },
+        {
+            "requirement_id": "SAI-11",
+            "job_id": "8556658002",
+            "gemini_skills": [
+                "Business System Expertise"
+            ],
+            "status": "partial",
+            "note": "The model captures the business-systems area, but the label 'Expertise' overstates the source's familiarity requirement and the output does not clearly preserve the separate essential data-model/workflow understanding."
+        },
+        {
+            "requirement_id": "BEP-02",
+            "job_id": "8704363002",
+            "gemini_skills": [
+                "LLM application frameworks"
+            ],
+            "status": "partial",
+            "note": "Evidence includes the alternative route, but the skill label is narrower than the complete requirement."
+        },
+        {
+            "requirement_id": "BEP-05",
+            "job_id": "8704363002",
+            "gemini_skills": [
+                "Ruby on Rails, JavaScript, and Vue"
+            ],
+            "status": "partial",
+            "note": "The category is preferred, but the output wording may imply all three technologies; the source says 'and/or'."
+        },
+        {
+            "requirement_id": "AAI-01",
+            "job_id": "8940982002",
+            "gemini_skills": [
+                "Solid engineering fundamentals"
+            ],
+            "status": "partial",
+            "only_if_skill_present": true,
+            "note": "Gemini's 'Solid engineering fundamentals' captures the engineering-fundamentals half of this compound requirement; the technology-curiosity half (foundational and cutting-edge, simplest solution that works) is not separately captured."
+        },
+        {
+            "requirement_id": "SAI-01",
+            "job_id": "8556658002",
+            "gemini_skills": [
+                "Solid engineering fundamentals"
+            ],
+            "status": "partial",
+            "only_if_skill_present": true,
+            "note": "Gemini's 'Solid engineering fundamentals' captures the engineering-fundamentals half of this compound requirement; the technology-curiosity half (foundational and cutting-edge, simplest solution that works) is not separately captured."
+        }
+    ]
+}

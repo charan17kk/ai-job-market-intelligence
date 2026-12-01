@@ -1,0 +1,18 @@
+{
+    "actorSpecification": 1,
+    "name": "ai-job-market-intelligence",
+    "title": "AI Job Market Intelligence",
+    "description": "Collect public Greenhouse job listings, detect in-demand technical skills, and get Gemini-powered job analysis with automated evidence checks.",
+    "version": "0.1",
+    "buildTag": "latest",
+    "readme": "../README.md",
+    "dockerfile": "./Dockerfile",
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "environmentVariables": {},
+    "minMemoryMbytes": 256,
+    "maxMemoryMbytes": 1024
+}

@@ -1,0 +1,27 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "AI Job Market Intelligence output",
+    "description": "Job records plus three reports stored in the run's Key-value Store.",
+    "properties": {
+        "jobs": {
+            "type": "string",
+            "title": "Job listings (Dataset)",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        },
+        "skillSummary": {
+            "type": "string",
+            "title": "SKILL_SUMMARY - skill frequency and per-department statistics",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SKILL_SUMMARY"
+        },
+        "geminiAnalysis": {
+            "type": "string",
+            "title": "GEMINI_ANALYSIS - AI analysis of the selected jobs, including each job's coverage review (or why it was skipped)",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/GEMINI_ANALYSIS"
+        },
+        "evaluationReport": {
+            "type": "string",
+            "title": "EVALUATION_REPORT - automated checks on the AI analysis and its coverage review",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/EVALUATION_REPORT"
+        }
+    }
+}

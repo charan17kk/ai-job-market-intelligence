@@ -1,0 +1,44 @@
+{
+    "$schema": "https://apify.com/schemas/v1/input.ide.json",
+    "title": "AI Job Market Intelligence",
+    "description": "Collect a company's public job listings from its Greenhouse job board, find the technical skills employers ask for, and optionally analyze a few jobs with Gemini AI.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "board_token": {
+            "title": "Greenhouse board token",
+            "type": "string",
+            "description": "The company identifier in its Greenhouse job-board URL. Example: for boards.greenhouse.io/gitlab, enter gitlab.",
+            "editor": "textfield",
+            "prefill": "gitlab",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "minLength": 1,
+            "maxLength": 100
+        },
+        "enable_gemini": {
+            "title": "Analyze jobs with Gemini AI",
+            "type": "boolean",
+            "description": "When on, a few selected jobs are analyzed by Gemini (mandatory vs preferred skills, experience, responsibilities). Requires the GEMINI_API_KEY secret environment variable on the Actor. Turn off to collect jobs and skill statistics only.",
+            "default": true
+        },
+        "max_jobs_for_ai": {
+            "title": "Maximum jobs for AI analysis",
+            "type": "integer",
+            "description": "How many job descriptions Gemini analyzes (most AI-related jobs first). Each one is a paid API call, so keep this small. Maximum 10.",
+            "default": 3,
+            "minimum": 0,
+            "maximum": 10
+        },
+        "job_ids_for_ai": {
+            "title": "Job IDs for AI analysis (testing only)",
+            "type": "array",
+            "description": "Leave empty for normal use: the Actor then picks the most AI-related jobs itself. For a controlled before-and-after comparison, list the exact Greenhouse job IDs to analyze (at most 10, analyzed in the order given, never more than 'Maximum jobs for AI analysis'). IDs that are not on the board are reported and skipped; there is no fallback to automatic selection.",
+            "editor": "stringList",
+            "default": [],
+            "maxItems": 10
+        }
+    },
+    "required": [
+        "board_token"
+    ]
+}

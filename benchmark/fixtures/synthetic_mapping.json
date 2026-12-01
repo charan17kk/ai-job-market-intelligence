@@ -1,0 +1,9 @@
+{
+    "_note": "SYNTHETIC TEST FIXTURE - not real data.",
+    "mappings": [
+        {
+            "requirement_id": "S2",
+            "predicted_names": ["Synthetic beta"]
+        }
+    ]
+}

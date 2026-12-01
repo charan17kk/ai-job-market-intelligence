@@ -1,0 +1,51 @@
+# Secrets and local environment
+.env
+.env.*
+*.key
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Apify / Crawlee local storage and tooling
+storage/
+apify_storage/
+.apify/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# --- Research artifacts: never part of the Actor deployment -----------------
+# (Kept locally under research/. Apify documents that `apify push` honours
+# .gitignore; .actorignore carries the same block as a belt-and-braces measure.)
+research/
+/dataset_*.json
+*.xlsx
+*.xls
+~$*
+/*.png
+/*.jpg
+/*.jpeg
+/*.gif
+/*.webp
+/GEMINI_ANALYSIS*.json
+/EVALUATION_REPORT*.json
+/SKILL_SUMMARY*.json
+/audit_*
+/tmp/
+/scratch/
+*.tmp
+benchmark/reports/
+
+.coverage
+htmlcov/
+
+# Local run outputs and notes (not part of the project)
+/current_ouputs/
+/current_outputs/
+/prompt.md

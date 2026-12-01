@@ -1,0 +1,8 @@
+{"job_id": "SYNTHETIC-1", "requirement": "Synthetic skill alpha", "predicted_label": "mandatory", "evidence": "SYNTHETIC"}
+{"job_id": "SYNTHETIC-1", "requirement": "Synthetic beta", "predicted_label": "mandatory", "evidence": "SYNTHETIC"}
+{"job_id": "SYNTHETIC-1", "requirement": "synthetic skill gamma", "predicted_label": "preferred", "evidence": "SYNTHETIC"}
+{"job_id": "SYNTHETIC-1", "requirement": "Synthetic skill delta", "predicted_label": "preferred", "evidence": "SYNTHETIC"}
+{"job_id": "SYNTHETIC-1", "requirement": "Synthetic skill zeta", "predicted_label": "mandatory", "evidence": "SYNTHETIC"}
+{"job_id": "SYNTHETIC-1", "requirement": "Synthetic skill extra", "predicted_label": "mandatory", "evidence": "SYNTHETIC"}
+{"job_id": "SYNTHETIC-2", "requirement": "Synthetic skill iota", "predicted_label": "mandatory", "evidence": "SYNTHETIC"}
+{"job_id": "SYNTHETIC-2", "requirement": "Synthetic skill iota", "predicted_label": "preferred", "evidence": "SYNTHETIC"}
